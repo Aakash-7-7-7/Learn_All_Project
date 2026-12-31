@@ -1,4 +1,4 @@
-from append_db import *
+from database.append_db import *
 
 def show_all():
     return show_all_expenses()
