@@ -7,7 +7,7 @@ def get_conn():
         port=5432,
         dbname="expense_tracker",
         user="postgres",
-        password="Tyler@123"
+        password="Your_Postgres_Password"
     )
 
 def show_all_expenses():
